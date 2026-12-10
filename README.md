@@ -1,58 +1,86 @@
-<div align="center">
 
-<!-- Header Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=180&section=header&text=MAHENDRA%20BONDRE&fontSize=42&fontColor=00FF41&animation=fadeIn&fontAlignY=36&desc=Developer%20%7C%20Student%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" width="100%" />
+# 👋 Hey, I'm Mahendra Bondre
 
-<!-- Custom Developer Logo / Emblem -->
-<img src="https://img.shields.io/badge/%3CMB%2F%3E-MAHENDRA_BONDRE-00FF41?style=for-the-badge&logo=matrix&logoColor=000000&labelColor=00FF41&color=000000" height="36" alt="MB Logo" />
+### 💻 CSE Student | IIT Madras BS | Aspiring LLM & RAG Engineer
 
-<br/><br/>
-
-<!-- Animated Typing SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=800&lines=Computer+Science+Engineering+Student;Python+%7C+C%2B%2B+%7C+JavaScript;Exploring+AI+%26+Data+Science;Building+%E2%80%A2+Learning+%E2%80%A2+Innovating" alt="Typing SVG" />
-
-<br/>
-
-<!-- Social & Profile View Badges -->
-<p align="center">
-  <a href="https://github.com/Mahendrabondre12">
-    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=00FF41" alt="GitHub" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Mahendrabondre12&style=for-the-badge&color=00FF41&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
-</div>
+I'm passionate about Artificial Intelligence, Machine Learning, and Large Language Models. I love learning new technologies, building projects, and exploring how AI works.
 
 ---
 
-### 🟢 About Me & Terminal Profile
+## 🚀 About Me
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <br/>
-      <ul>
-        <li>🎓 <b>Computer Science & Engineering</b> Student</li>
-        <li>📚 Pursuing <b>BS in Data Science and Applications</b> at <b>IIT Madras</b></li>
-        <li>💻 Interested in <b>Software Engineering</b> and Development</li>
-        <li>🤖 Exploring <b>Artificial Intelligence & Machine Learning</b></li>
-        <li>🐍 Learning <b>Python</b> and problem-solving</li>
-        <li>⚙️ Exploring <b>C++, JavaScript</b> and <b>Data Structures</b></li>
-        <li>🚀 Building projects and learning through practical experience</li>
-      </ul>
-    </td>
-    <td width="45%" valign="top">
+- 🎓 B.Tech in Computer Science Engineering
+- 🎓 IIT Madras BS – Data Science and Applications
+- 🤖 Interested in LLMs, RAG, NLP & Generative AI
+- 🧠 Exploring Transformers, AI Agents & MCP
+- 💻 Learning by building real-world projects
+- 🎯 Goal: Become an LLM / RAG Engineer
 
-```bash
-$ whoami
-Mahendra Bondre
+---
 
-$ logo
-<MB/> • Matrix Edition
+## 🛠️ Tech Stack
 
-$ education
-• CS Engineering Undergrad
-• BS Data Science @ IIT Madras
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-$ mission
-Build. Learn. Innovate. Repeat.
+### Data Science
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### AI & Machine Learning
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-6A5ACD?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-412991?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-008080?style=for-the-badge)
+
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📚 Currently Learning
+
+- Python & Object-Oriented Programming
+- Data Structures and Algorithms
+- Database Management Systems
+- Machine Learning Fundamentals
+- Natural Language Processing
+- Large Language Models
+- Retrieval-Augmented Generation
+- AI Agents & MCP
+
+---
+
+## 🎯 Goals
+
+- Build real-world AI/ML projects
+- Understand LLM architecture and Transformers
+- Develop end-to-end RAG applications
+- Explore LLM fine-tuning
+- Contribute to open-source projects
+- Become an AI Engineer
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mahendrabondre12&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mahendrabondre12&layout=compact&theme=tokyonight)
+
+---
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mahendrabondre12)
+
+---
+
+> "Learning every day. Building consistently. Improving continuously." 🚀
+
+
+
